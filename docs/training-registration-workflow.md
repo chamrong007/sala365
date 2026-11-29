@@ -19,9 +19,10 @@ questions (keep the question labels recognizable for the flow):
 1. **Full name** — text, required.
 2. **Email address** — text, required; validate it as an email address.
 3. **Course** — choice, required:
-   - Microsoft 365 for study
-   - Azure fundamentals (AZ-900)
-   - Security, identity & compliance (SC-900)
+   - Networking Essentials
+   - Linux System Administration
+   - Cybersecurity Foundations
+   - Cloud & Security Essentials
 4. **Preferred schedule** — choice, required (add only dates/times SALA365 can
    actually offer).
 5. **School or institution** — text, optional.
@@ -35,11 +36,11 @@ explain in the form description that applicants should use an email address
 they can access. Do not request passwords, payment-card details, government
 identifiers, or other unnecessary sensitive information.
 
-The course-specific Telegram links use `/start` payloads
-`student-m365`, `student-azure`, and `student-security`. Configure
-`@Sala365Bot` to recognize these payloads and reply with the matching course
-name, the registration form link, and a way to ask a person for help. Telegram
-deep links only open the bot with a start payload; they do not submit a
+The course-specific Telegram links use `/start` payloads `student-networking`,
+`student-linux`, `student-cybersecurity`, and `student-cloud-security`.
+Configure `@Sala365Bot` to recognize these payloads and reply with the matching
+course name, the registration form link, and a way to ask a person for help.
+Telegram deep links only open the bot with a start payload; they do not submit a
 registration or send student details.
 
 Configure the bot's persistent menu with **🎓 Register**, **📚 Courses**,
@@ -148,7 +149,8 @@ encode values before using HTML.
 
 - Website navigation, hero, and each student course open the published form.
 - Each course-specific Telegram link opens `@Sala365Bot` with the expected
-  `/start` payload.
+  `/start` payload (`student-networking`, `student-linux`,
+  `student-cybersecurity`, or `student-cloud-security`).
 - A valid test response appears in Microsoft Forms with the selected course.
 - The student receives the confirmation email at the submitted address.
 - `admin@sala365.com` receives the administration notification.
